@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>自己紹介 - Yuki Urihara</title>
+</head>
+<body>
+    <h1>自己紹介</h1>
+    <h2>プロフィール</h2>
+        <p>名前　瓜原優生</p>
+        <p>年齢　25歳</p>
+        <p>出身地　東京都</p>
+        <p>趣味　サッカー</p>
+    <h2>好きなもの</h2>
+        <ul>
+            <li>野菜炒め</li>
+            <li>バナナ</li>
+            <li>特になし</li>
+        </ul>
+    <h2>今年の目標</h2>
+        <ol>
+            <li>メンタルの克服</li>
+            <li>プログラミング学習時間確保</li>
+            <li>基本情報技術者資格取得</li>
+        </ol>
+    <h2>リンク</h2>
+        <a href="https://github.com/azz-uri1219" target="_blank">私のGitHub</a>
+    <h2>好きな風景</h2>
+        <img src="landscape.JPG" alt="好きな風景" width="400">
+    <h2>お問い合わせ</h2>
+        <form action="/submit" method="POST">
+            <div>
+            <label for="user name">お名前：</label>
+            <input type="text" id="user name" name="name" placeholder="名前">
+            </div>
+            <div>
+            <label for="q type">お問い合わせ種別：</label>
+            <select name="type" id="q type" required>
+                <option value="">-- 選択してください --</option>
+                <option value="normal">一般的なお問い合わせ</option>
+                <option value="opinion">ご意見・ご要望</option>
+            </select>
+            </div>
+            <div>
+            <label for="q message">お問い合わせ内容：</label>
+            <textarea name="message" id="q message" rows="3" cols="20" placeholder="問い合わせ内容" required></textarea>
+            </div>
+        </form>
+</body>
+</html>
